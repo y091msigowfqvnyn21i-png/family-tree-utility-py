@@ -1,0 +1,7 @@
+services:
+  family-tree-utility:
+    build: .
+    image: family-tree-utility:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
